@@ -1,3 +1,68 @@
+# 🎥 Deepfake Video Detection System
+
+## 📌 Overview
+With the rapid rise of manipulated media, detecting deepfake videos has become increasingly important.  
+This project focuses on identifying whether a video is real or fake using deep learning techniques.  
+The system analyzes video frames and detects inconsistencies to classify the content.
+
+---
+
+## 🚀 Features
+- Detects deepfake videos using AI-based models  
+- Extracts and analyzes frames from input videos  
+- Provides prediction results based on learned patterns  
+- Simple and easy-to-run implementation  
+
+---
+
+## 🛠 Tech Stack
+- Python
+- Streamlit
+- OpenCV  
+- TensorFlow / PyTorch  
+- NumPy, Pandas  
+
+---
+
+## 📂 Project Structure
+  deepfake-video-detection/
+│── train.py
+│── utils.py
+│── requirements.txt
+│── README.md
+
+---
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository:
+
+git clone https://github.com/talkwithharsh/deepfake-video-detection.git
+
+cd deepfake-video-detection
+
+
+2. Install dependencies:
+
+pip install -r requirements.txt
+
+
+3. Run the project:
+
+python train.py
+
+
+---
+
+## 📦 Model
+The trained model is not uploaded due to large file size.  
+You can download it from here: https://drive.google.com/drive/folders/1P-Ze64c1JMZTvg9ve0w5G8mUMgEkrIDN?usp=sharing
+
+---
+
+
 # Deepfake Video Detection System
 
 A production-ready Streamlit web app that detects deepfake videos using a **ResNeXt50_32x4d + LSTM** model.
@@ -121,6 +186,8 @@ No manual conversion needed — drop any compatible `.pt` into `models/` and it 
 
 ---
 
-## Hardware
+
+## 👨‍💻 Author
+Harsh Kumar
 
 GPU (CUDA) is used automatically if available. CPU fallback is fully supported.
